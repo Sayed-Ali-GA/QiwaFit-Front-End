@@ -7,9 +7,7 @@ function App() {
 
   return (
     <>
-
-
-
+      <h1>QiwaFit</h1>
 
     </>
   )
