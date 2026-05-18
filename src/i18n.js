@@ -1,23 +1,18 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
 
+import en from "./locales/en.json";
+import ar from "./locales/ar.json";
+
 i18n.use(initReactI18next).init({
   resources: {
-    en: {
-      translation: {
-        welcome: "Welcome to QiwaFit",
-        login: "Sign In",
-      },
-    },
-    ar: {
-      translation: {
-        welcome: "أهلاً بك في QiwaFit",
-        login: "تسجيل الدخول",
-      },
-    },
+    en: { translation: en },
+    ar: { translation: ar },
   },
-  lng: "en",
+
+  lng: localStorage.getItem("lang") || "en",
   fallbackLng: "en",
+
   interpolation: {
     escapeValue: false,
   },

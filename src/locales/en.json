@@ -1,6 +1,7 @@
 {
-    "welcome": "Welcome",
-    "signin": "Login",
-    "signup": "Sign Up"
-    
+  "signOut": "Sign Out",
+  "signIn": "Sign In",
+  "signUp": "Sign Up",
+  "homeH1": "ready for your next workout?",
+  "homeP": "Get started with your fitness journey today!"
 }
