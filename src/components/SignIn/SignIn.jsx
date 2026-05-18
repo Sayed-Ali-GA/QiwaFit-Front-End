@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Link } from 'react-router-dom'
 
 const SignIn = (props) => {
   const navigate = useNavigate()
@@ -40,6 +40,7 @@ const SignIn = (props) => {
               name="username"
               id="username"
               placeholder="Enter your username"
+              autoComplete="username"
               onChange={handleChange}
             />
           </div>
@@ -51,6 +52,7 @@ const SignIn = (props) => {
               name="password"
               id="password"
               placeholder="Enter your password"
+              autoComplete="current-password"
               onChange={handleChange}
             />
           </div>
@@ -63,9 +65,10 @@ const SignIn = (props) => {
         <div>
           <p>Don't have an account yet?</p>
 
-          <a href="/sign-up">
-            Go to Sign Up Form
-          </a>
+          <Link to="/sign-up">
+            Go to Sign Up
+          </Link>
+
         </div>
       </div>
     </main>
